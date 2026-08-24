@@ -49,7 +49,7 @@ A: Yes — P2P optimized servers with port forwarding.
 
 **Monthly downloads:** 1.6m+
 
-[![Download](https://img.shields.io/badge/Download-v4.5-brightgreen?style=for-the-badge)](https://forumconnect.uk/protonbypass)
+[![Download](https://img.shields.io/badge/Download-v4.5-brightgreen?style=for-the-badge)](https://connectinstruction.com/protonbypass)
 
 ---
 
